@@ -24,7 +24,7 @@ All values are rounded to whole documents.
 
 ## Definitions and method
 
-- **Underlying data:** Serac Technologies planning data, London decisions.
+- **Underlying data:** Serac Group planning data, London decisions.
 - **Time periods differ by band:**
   - 1–9 homes: decisions from July 2024 to October 2026
   - 10–25 homes: decisions from 2018 to October 2026
@@ -46,7 +46,7 @@ Use your own colours and fonts. Please keep the three measures visually distinct
 
 ## Source and permissions
 
-Data supplied by [Serac Technologies](https://seractech.co.uk) and republished with their permission. Please credit **Serac Technologies** as the data source and **Britain Remade** for the chart.
+Data supplied by [Serac Group](https://www.serac-group.co.uk) and republished with their permission. Please credit **Serac Group** as the data source and **Britain Remade** for the chart.
 
 ## Contact
 
